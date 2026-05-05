@@ -1,7 +1,7 @@
 {
   "name": "meshcore-open",
   "scripts": {
-    "build": "dart run build_pipe:build",
+    "build": "node init && dart run build_pipe:build",
     "deploy": "bun x wrangler deploy"
   }
 }
