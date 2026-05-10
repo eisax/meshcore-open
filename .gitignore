@@ -53,7 +53,6 @@ app.*.map.json
 .flutter-plugins-dependencies
 
 # Environment and secrets
-.env
 *.env
 secrets.dart
 
@@ -85,8 +84,9 @@ keystore.properties
 *.mocks.dart
 
 # IDE
-.vscode/launch.json
-.vscode/settings.json
+.contextstream/
 
 # Cloudflare Wrangler
 .wrangler
+config.bat
+node_modules
