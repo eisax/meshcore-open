@@ -32,6 +32,8 @@ from typing import Any, Dict, List, Tuple, Optional
 from urllib import request
 
 
+import utils.transport
+import utils.session
 # Placeholder patterns
 SIMPLE_PLACEHOLDER_RE = re.compile(r"\{(\w+)\}")
 ICU_VAR_RE = re.compile(r"\{(\w+)\s*,\s*(?:plural|select|selectordinal)\s*,", re.IGNORECASE)
